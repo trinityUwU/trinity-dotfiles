@@ -1,0 +1,14 @@
+local/illogical-impulse-audio
+local/illogical-impulse-backlight
+local/illogical-impulse-basic
+local/illogical-impulse-bibata-modern-classic-bin
+local/illogical-impulse-fonts-themes
+local/illogical-impulse-hyprland
+local/illogical-impulse-kde
+local/illogical-impulse-microtex-git
+local/illogical-impulse-microtex-git-debug
+local/illogical-impulse-portal
+local/illogical-impulse-python
+local/illogical-impulse-screencapture
+local/illogical-impulse-toolkit
+local/illogical-impulse-widgets
